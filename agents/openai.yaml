@@ -1,0 +1,4 @@
+interface:
+  display_name: "包装生图与提示词评测"
+  short_description: "按主题设计包装推广图，逐版对照问题图与评分，选出最适合封面的版本"
+  default_prompt: "用 $packaging-prompt-lab 比较这组包装图，逐版说明提示词变化，标出 Bad Case，推荐每个主题的封面和下一步改法。"
